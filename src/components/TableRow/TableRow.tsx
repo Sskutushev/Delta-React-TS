@@ -1,5 +1,5 @@
 import React from "react";
-import { TableRowProps, MetricData, CellStyle } from "../../types";
+import { TableRowProps } from "../../types";
 import { ChartSection } from "../ChartSection";
 import {
   formatNumber,
