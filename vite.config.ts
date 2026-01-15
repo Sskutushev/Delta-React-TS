@@ -4,6 +4,7 @@ import path from "path";
 
 export default defineConfig({
   plugins: [react()],
+  base: '/Delta-React-TS/', // Base path for GitHub Pages deployment
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
@@ -17,4 +18,8 @@ export default defineConfig({
     port: 3000,
     open: true,
   },
+  build: {
+    outDir: 'docs', // Output to 'docs' folder for GitHub Pages
+    emptyOutDir: true, // Clear the output directory before building
+  }
 });
