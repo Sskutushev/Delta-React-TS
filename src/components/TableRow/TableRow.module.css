@@ -1,0 +1,112 @@
+.dataRow {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.dataRow:hover {
+  background-color: rgba(0, 0, 0, 0.03);
+}
+
+.dataRow:focus {
+  outline: 2px solid #4caf50;
+  outline-offset: -2px;
+}
+
+.expanded {
+  background-color: #e3f2fd !important;
+}
+
+.cell {
+  padding: 12px 16px;
+  border-right: 1px solid #e0e0e0;
+  transition: background-color 0.2s ease;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.cell:nth-child(2) {
+  text-align: right;
+}
+
+.labelCell {
+  padding: 12px 16px;
+  font-weight: 500;
+  border-right: 1px solid #e0e0e0;
+  text-align: left;
+  background-color: #f8f9fa;
+  white-space: nowrap;
+}
+
+.current {
+  background-color: rgba(173, 216, 230, 0.2);
+}
+
+.positive {
+  background-color: rgba(144, 238, 144, 0.3);
+}
+
+.negative {
+  background-color: rgba(255, 182, 193, 0.3);
+}
+
+.neutral {
+  background-color: transparent;
+}
+
+.grey {
+  background-color: #f8f9fa;
+}
+
+.percentage {
+  margin-left: 15px;
+  font-weight: 600;
+}
+
+.positive .percentage {
+  color: #28a745;
+}
+
+.negative .percentage {
+  color: #dc3545;
+}
+
+.grey .percentage {
+  color: #28a745;
+}
+
+.chartRow {
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.chartCell {
+  padding: 0 !important;
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .cell,
+  .labelCell {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  .cell,
+  .labelCell {
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cell,
+  .labelCell {
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+
+  .percentage {
+    margin-left: 8px;
+  }
+}
